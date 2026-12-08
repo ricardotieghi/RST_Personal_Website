@@ -21,7 +21,7 @@
   status: published
   url: https://ai.nejm.org/doi/full/10.1056/Aipc2500587
   scholarId: YsMSGLbcyi4C
-  citations: 14
+  citations: 15
   topics: [policy]
   featured: true
   image: nejm-ai-nams.jpg
@@ -58,7 +58,7 @@
   status: published
   url: https://doi.org/10.1021/EHP.6c01149
   scholarId: 2osOgNQ5qMEC
-  citations: 7
+  citations: 8
   topics: [ml, tools]
   featured: true
   image: detox-ehp.png
@@ -89,7 +89,7 @@
   status: published
   url: https://doi.org/10.1002/wcms.70047
   scholarId: zYLM7Y9cAGgC
-  citations: 11
+  citations: 12
   topics: [ai, tools]
   image: knime-llm-extraction.jpg
 
